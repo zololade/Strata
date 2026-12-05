@@ -1,4 +1,4 @@
-type HandlerFn = (match: HTMLElement, e: Event) => void;
+type HandlerFn<E extends Event = Event> = (match: HTMLElement, e: E) => void;
 
 type HandlersByEvent = {
   click?: Record<string, HandlerFn>;
@@ -7,12 +7,11 @@ type HandlersByEvent = {
   paste?: Record<string, HandlerFn>;
 };
 
-function initializeEvents(handlers: HandlersByEvent) {
-  const main = document.querySelector("#app") as HTMLElement;
+function initializeEvents(handlers: HandlersByEvent, rootElement: HTMLElement) {
   const actionHandlers = new Map(Object.entries(handlers) as [string, Record<string, HandlerFn>][]);
 
   actionHandlers.forEach((v, k) =>
-    main.addEventListener(k, (e) => {
+    rootElement.addEventListener(k, (e) => {
       const target = e.target as HTMLElement;
       if (!target) return;
       const el = target.closest("[data-action]") as HTMLElement | null;

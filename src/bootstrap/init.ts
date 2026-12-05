@@ -1,15 +1,18 @@
 // domHandlers factories
 import { buildHandlersRegistry } from "../handlers/registry";
 import { createPersistence } from "../persistence";
-import { createSnapshot, buildStoreSelectors, createDispatch, createReducer } from "../store";
+import { buildStoreSelectors, createDispatch, createReducer, createSnapshot } from "../store";
 // bootstrap/init.ts
 import { initializeEvents, type HandlersByEvent } from "../ui/eventDelegation";
 import { createTaskReactions } from "../ui/reactions/taskReaction";
 import { createAppShell } from "../ui/views/home";
-import { initializeServices, appBus } from "./initializers/eventInit";
+import { appBus, initializeServices } from "./initializers/eventInit";
 
 async function init() {
+  const rootEl = (document.querySelector("#app") ?? false) as HTMLElement | null;
+
   try {
+    if (!rootEl) throw new Error("root not found");
     const persistence = createPersistence();
     const { projectActions, taskActions, itemActions, enqueuePersist, rehydrate } = persistence;
     const { store, bind } = createSnapshot(rehydrate);
@@ -31,10 +34,14 @@ async function init() {
     bind(loadState);
     initializeServices(selectors, ui, taskReactions);
     await ui.appShell();
-    initializeEvents(handlers);
+    initializeEvents(handlers, rootEl);
   } catch (error) {
     console.error("App initialization failed:", error);
-    document.querySelector("#app")!.textContent = "Oops! Something went wrong loading the app.";
+    const wall = !rootEl
+      ? document.body.appendChild(Object.assign(document.createElement("div"), { id: "app" }))
+      : rootEl;
+    const wallMsg = "Oops! Something went wrong loading the app.";
+    wall.textContent = wallMsg;
   }
 }
 
