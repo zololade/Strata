@@ -1,4 +1,4 @@
-import type { PageData } from "../../../lib/Page";
+import type { PageData } from "../../../lib/Page/Page";
 
 function newProject(): PageData {
   return {
@@ -78,4 +78,5 @@ const ModalManager = {
   },
 };
 
-export { newProject, ModalManager };
+export { ModalManager, newProject };
+

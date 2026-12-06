@@ -1,4 +1,4 @@
-import type { PageData } from "../../../lib/Page";
+import type { PageData } from "../../../lib/Page/Page";
 import type { ProjectInstance } from "../../../types/Types";
 import { button } from "./btn";
 
@@ -48,4 +48,5 @@ function generateList(projects: ProjectInstance[]): PageData {
   }));
 }
 
-export { projectLoader, generateList };
+export { generateList, projectLoader };
+

@@ -1,4 +1,4 @@
-import type { PageData } from "../../../lib/Page";
+import type { PageData } from "../../../lib/Page/Page";
 import type { ProjectInstance, TaskInstance } from "../../../types/Types";
 import { button } from "./btn";
 import { selectedProj } from "./selectedProj";
@@ -90,4 +90,5 @@ function detailPanelShell(): PageData {
   };
 }
 
-export { viewProject, detailPanelShell };
+export { detailPanelShell, viewProject };
+

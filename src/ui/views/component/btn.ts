@@ -1,4 +1,4 @@
-import type { PageData } from "../../../lib/Page";
+import type { PageData } from "../../../lib/Page/Page";
 
 type incoming = {
   cls: string;

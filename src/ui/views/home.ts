@@ -1,5 +1,5 @@
 import type { EventBus } from "../../lib/EventBus/EventBus";
-import { renderElementAsync } from "../../lib/Page";
+import { renderElementAsync } from "../../lib/Page/Page";
 import type { StoreSelectors } from "../../store";
 import { button } from "./component/btn";
 import { detailPanelShell } from "./component/detailPanel";

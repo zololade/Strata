@@ -1,5 +1,5 @@
-import type { PageData } from "../../../lib/Page";
-import { formatDuration, getTimeObj } from "../../../lib/time";
+import type { PageData } from "../../../lib/Page/Page";
+import { formatDuration, getTimeObj } from "../../../lib/Time/Time";
 import type { ProjectInstance, TaskInstance } from "../../../types/Types";
 import { button } from "./btn";
 import { kebabMenuContent } from "./KebabMenu";
@@ -217,4 +217,5 @@ function generateTaskContent(currTask: TaskInstance, duration: string): PageData
   ];
 }
 
-export { selectedProj, generateTaskStatus };
+export { generateTaskStatus, selectedProj };
+

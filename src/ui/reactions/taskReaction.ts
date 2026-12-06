@@ -1,5 +1,5 @@
-import { renderElementAsync } from "../../lib/Page";
-import { formatDuration, getTimeObj } from "../../lib/time";
+import { renderElementAsync } from "../../lib/Page/Page";
+import { formatDuration, getTimeObj } from "../../lib/Time/Time";
 import type { StoreSelectors } from "../../store";
 import { viewProject } from "../views/component/detailPanel";
 import { generateTaskStatus } from "../views/component/selectedProj";

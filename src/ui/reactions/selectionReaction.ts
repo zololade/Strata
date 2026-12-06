@@ -1,4 +1,4 @@
-import { renderElementAsync } from "../../lib/Page";
+import { renderElementAsync } from "../../lib/Page/Page";
 import type { StoreSelectors } from "../../store";
 import { viewProject } from "../views/component/detailPanel";
 import { kebabMenuContent } from "../views/component/KebabMenu";

@@ -1,4 +1,4 @@
-import type { PageData } from "../../../lib/Page";
+import type { PageData } from "../../../lib/Page/Page";
 import { button } from "./btn";
 
 type MenuOption = {
