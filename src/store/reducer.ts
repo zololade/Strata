@@ -2,7 +2,7 @@ import type { EventBus } from "../lib/EventBus/EventBus";
 import type { EnqueuePersist } from "../persistence/writeQueue";
 import type { Command, Result } from "../types/command";
 import type { StoredType } from "../types/Types";
-import * as Item from "./Items";
+import * as Item from "./Items/Item";
 import * as Project from "./Projects";
 import * as Task from "./Tasks";
 
