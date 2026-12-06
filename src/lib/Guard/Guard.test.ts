@@ -1,4 +1,4 @@
-import { hasKeys } from "./guard";
+import { hasKeys } from "./Guard";
 
 describe("hasKeys", () => {
   const testObj = {

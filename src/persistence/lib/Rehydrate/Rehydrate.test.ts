@@ -1,6 +1,6 @@
 import { TestData } from "../../../../test/TestData";
 import type { ItemInstance, ProjectInstance, StoredType, TaskInstance } from "../../../types/Types";
-import { rehydrateFactory } from "./rehydrate";
+import { rehydrateFactory } from "./Rehydrate";
 
 describe("rehydrateFactory", () => {
   describe("good data", () => {
