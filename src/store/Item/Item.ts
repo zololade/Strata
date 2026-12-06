@@ -105,4 +105,6 @@ function updateItem(
   return { type: "updatedItem", id: itemId };
 }
 
+export type RemoveItemFn = typeof removeItem;
+
 export { createItem, Item, removeItem, updateItem };

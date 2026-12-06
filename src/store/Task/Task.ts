@@ -2,7 +2,7 @@ import type { EventBus } from "../../lib/EventBus/EventBus";
 import type { EnqueuePersist } from "../../persistence/writeQueue";
 import type { Result } from "../../types/command";
 import type { NewTaskInput, StoredType, TaskInstance, TaskUpdate } from "../../types/Types";
-import { removeItem } from "../Item/Item";
+import type { RemoveItemFn } from "../Item/Item";
 
 type Payload = {
   taskId: string;
@@ -53,7 +53,12 @@ function createTask(
   };
 }
 
-function removeTask(store: StoredType, enqueuePersist: EnqueuePersist, payload: Payload): Result {
+function removeTask(
+  store: StoredType,
+  enqueuePersist: EnqueuePersist,
+  payload: Payload,
+  removeItem: RemoveItemFn,
+): Result {
   const { taskId } = payload;
   //clean up items
   enqueuePersist({
@@ -115,5 +120,7 @@ function updateTask(
 
   return { type: "updatedTask", id: taskId };
 }
+
+export type RemoveTaskFn = typeof removeTask;
 
 export { createTask, removeTask, Task, updateTask };

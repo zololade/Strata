@@ -7,7 +7,7 @@ import type {
   ProjectUpdate,
   StoredType,
 } from "../../types/Types";
-import { removeTask } from "../Task/Task";
+import type { RemoveTaskFn } from "../Task/Task";
 
 type Payload = {
   projectId: string;
@@ -57,6 +57,7 @@ function removeProject(
   store: StoredType,
   enqueuePersist: EnqueuePersist,
   payload: Payload,
+  removeTask: RemoveTaskFn,
 ): Result {
   const { projectId } = payload;
 
