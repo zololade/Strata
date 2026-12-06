@@ -9,7 +9,7 @@ import { createAppShell } from "../ui/views/home";
 import { appBus, initializeServices } from "./initializers/eventInit";
 
 async function init() {
-  const rootEl = (document.querySelector("#app") ?? false) as HTMLElement | null;
+  const rootEl = document.querySelector("#app") as HTMLElement | null;
 
   try {
     if (!rootEl) throw new Error("root not found");
