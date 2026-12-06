@@ -3,7 +3,7 @@ import type { EnqueuePersist } from "../persistence/writeQueue";
 import type { Command, Result } from "../types/command";
 import type { StoredType } from "../types/Types";
 import * as Item from "./Item/Item";
-import * as Project from "./Projects/Project";
+import * as Project from "./Project/Project";
 import * as Task from "./Tasks";
 
 function createReducer(enqueuePersist: EnqueuePersist, appBus: EventBus) {
