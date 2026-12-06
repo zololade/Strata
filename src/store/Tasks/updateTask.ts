@@ -1,4 +1,4 @@
-import type { EventBus } from "../../lib/EventBus";
+import type { EventBus } from "../../lib/EventBus/EventBus";
 import type { EnqueuePersist } from "../../persistence/writeQueue";
 import type { Result } from "../../types/command";
 import type { StoredType, TaskUpdate } from "../../types/Types";

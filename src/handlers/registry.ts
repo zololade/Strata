@@ -1,4 +1,4 @@
-import type { EventBus } from "../lib/EventBus";
+import type { EventBus } from "../lib/EventBus/EventBus";
 import type { Command, Result } from "../types/command";
 import { showMenu } from "../ui/reactions/menuReaction";
 import { createHandleCreateProj, createHandleCreateTask } from "./domHandlers/createNew";
@@ -7,14 +7,14 @@ import { createHandleShowMenu, handleCloseMenu } from "./domHandlers/menuHandler
 import { handleNavBtn, handleNavClose } from "./domHandlers/navTrigger";
 import { handleHideModal, handleOpenModal } from "./domHandlers/newProjModal";
 import {
-  createHandleUpdateFlag,
-  createHandleUpdateOverview,
-  createHandleUpdateTaskFlag,
-  createHandleUpdateTaskOverview,
-  createHandleUpdateTaskTitle,
-  createHandleUpdateTitle,
-  handlePasteAsPlainText,
-  handlePreventNewLine,
+    createHandleUpdateFlag,
+    createHandleUpdateOverview,
+    createHandleUpdateTaskFlag,
+    createHandleUpdateTaskOverview,
+    createHandleUpdateTaskTitle,
+    createHandleUpdateTitle,
+    handlePasteAsPlainText,
+    handlePreventNewLine,
 } from "./domHandlers/updateFields";
 import { createHandleSelectProj } from "./domHandlers/viewProject";
 

@@ -1,4 +1,4 @@
-import { EventBus } from "../../lib/EventBus";
+import { EventBus } from "../../lib/EventBus/EventBus";
 
 const databaseBus = new EventBus();
 const appBus = new EventBus();
@@ -45,4 +45,5 @@ function initializeServices(
   appBus.subscribe("flag:toggled", handleFlagToggled);
 }
 
-export { databaseBus, appBus, initializeServices };
+export { appBus, databaseBus, initializeServices };
+

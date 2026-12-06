@@ -1,4 +1,4 @@
-import type { EventBus } from "../../lib/EventBus";
+import type { EventBus } from "../../lib/EventBus/EventBus";
 import type { Command, Result } from "../../types/command";
 
 type UpdateProjectDeps = {
@@ -168,12 +168,6 @@ function handlePasteAsPlainText(_match: HTMLElement, e: Event) {
 }
 
 export {
-  createHandleUpdateTitle,
-  createHandleUpdateOverview,
-  createHandleUpdateFlag,
-  createHandleUpdateTaskTitle,
-  createHandleUpdateTaskOverview,
-  createHandleUpdateTaskFlag,
-  handlePreventNewLine,
-  handlePasteAsPlainText,
+    createHandleUpdateFlag, createHandleUpdateOverview, createHandleUpdateTaskFlag, createHandleUpdateTaskOverview, createHandleUpdateTaskTitle, createHandleUpdateTitle, handlePasteAsPlainText, handlePreventNewLine
 };
+

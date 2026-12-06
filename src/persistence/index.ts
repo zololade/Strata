@@ -1,9 +1,9 @@
 // persistence/index.ts
-import type { ProjectInstance, TaskInstance, ItemInstance } from "../types/Types";
+import type { ItemInstance, ProjectInstance, TaskInstance } from "../types/Types";
 import { createDatabase } from "./db";
 import { createInitialize } from "./initialize";
 import { getActions } from "./lib/getActions";
-import { rehydrateFactory } from "./lib/rehydrate";
+import { rehydrateFactory } from "./lib/Rehydrate/rehydrate";
 import { wrapper } from "./lib/wrapper";
 import { seedData as defaultSeedData } from "./seedData";
 import { createWriteQueue } from "./writeQueue";

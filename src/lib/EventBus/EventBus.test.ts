@@ -1,6 +1,4 @@
-import { beforeEach, describe, expect, it } from "vitest";
-
-import { EventBus } from "../../src/lib/EventBus";
+import { EventBus } from "./EventBus";
 
 describe("EventBus", () => {
   let testEvent: EventBus;

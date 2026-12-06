@@ -4,7 +4,7 @@ import type {
   ProjectInstance,
   StoredType,
   TaskInstance,
-} from "../../types/Types";
+} from "../../../types/Types";
 
 function rehydrateFactory(data: DBCollection, store: StoredType) {
   const projects = new Map<string, ProjectInstance>();

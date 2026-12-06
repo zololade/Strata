@@ -1,4 +1,4 @@
-import type { EventBus } from "../../lib/EventBus";
+import type { EventBus } from "../../lib/EventBus/EventBus";
 import { renderElementAsync } from "../../lib/Page";
 import type { StoreSelectors } from "../../store";
 import { button } from "./component/btn";

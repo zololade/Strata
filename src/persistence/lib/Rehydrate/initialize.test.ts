@@ -1,13 +1,6 @@
-import { beforeAll, describe, expect, it } from "vitest";
-
-import { rehydrateFactory } from "../../src/persistence/lib/rehydrate";
-import type {
-  ItemInstance,
-  ProjectInstance,
-  StoredType,
-  TaskInstance,
-} from "../../src/types/Types";
-import { TestData } from "./TestData";
+import { TestData } from "../../../../test/TestData";
+import type { ItemInstance, ProjectInstance, StoredType, TaskInstance } from "../../../types/Types";
+import { rehydrateFactory } from "./rehydrate";
 
 describe("rehydrateFactory", () => {
   describe("good data", () => {

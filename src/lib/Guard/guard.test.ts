@@ -1,6 +1,4 @@
-import { describe, expect, it } from "vitest";
-
-import { hasKeys } from "../../src/lib/guard";
+import { hasKeys } from "./guard";
 
 describe("hasKeys", () => {
   const testObj = {
