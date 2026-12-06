@@ -4,7 +4,7 @@ import type { Command, Result } from "../types/command";
 import type { StoredType } from "../types/Types";
 import * as Item from "./Item/Item";
 import * as Project from "./Project/Project";
-import * as Task from "./Tasks";
+import * as Task from "./Tasks/Task";
 
 function createReducer(enqueuePersist: EnqueuePersist, appBus: EventBus) {
   return function reducer(store: StoredType, command: Command): Result {

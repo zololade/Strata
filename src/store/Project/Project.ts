@@ -7,7 +7,7 @@ import type {
   ProjectUpdate,
   StoredType,
 } from "../../types/Types";
-import { removeTask } from "../Tasks";
+import { removeTask } from "../Tasks/Task";
 
 type Payload = {
   projectId: string;
