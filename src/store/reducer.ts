@@ -2,8 +2,8 @@ import type { EventBus } from "../lib/EventBus/EventBus";
 import type { EnqueuePersist } from "../persistence/writeQueue";
 import type { Command, Result } from "../types/command";
 import type { StoredType } from "../types/Types";
-import * as Item from "./Items/Item";
-import * as Project from "./Projects";
+import * as Item from "./Item/Item";
+import * as Project from "./Projects/Project";
 import * as Task from "./Tasks";
 
 function createReducer(enqueuePersist: EnqueuePersist, appBus: EventBus) {

@@ -1,7 +1,7 @@
 import type { EnqueuePersist } from "../../persistence/writeQueue";
 import type { Result } from "../../types/command";
 import type { StoredType } from "../../types/Types";
-import { removeItem } from "../Items/Item";
+import { removeItem } from "../Item/Item";
 
 type Payload = {
   taskId: string;
