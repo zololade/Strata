@@ -7,6 +7,7 @@ import type {
   ProjectUpdate,
   StoredType,
 } from "../../types/Types";
+import type { RemoveItemFn } from "../Item/Item";
 import type { RemoveTaskFn } from "../Task/Task";
 
 type Payload = {
@@ -58,6 +59,7 @@ function removeProject(
   enqueuePersist: EnqueuePersist,
   payload: Payload,
   removeTask: RemoveTaskFn,
+  removeItem: RemoveItemFn,
 ): Result {
   const { projectId } = payload;
 
@@ -69,7 +71,7 @@ function removeProject(
     onSuccess: () => {
       store.projects.delete(projectId);
       const tasks = [...store.tasks.values()].filter((val) => val.projectId === projectId);
-      tasks.forEach((val) => removeTask(store, enqueuePersist, { taskId: val.id }));
+      tasks.forEach((val) => removeTask(store, enqueuePersist, { taskId: val.id }, removeItem));
       if (payload.onPersistSuccess) payload.onPersistSuccess();
     },
   });

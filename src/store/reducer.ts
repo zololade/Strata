@@ -10,7 +10,13 @@ function createReducer(enqueuePersist: EnqueuePersist, appBus: EventBus) {
   return function reducer(store: StoredType, command: Command): Result {
     switch (command.type) {
       case "removeProject":
-        return Project.removeProject(store, enqueuePersist, command.data, Task.removeTask);
+        return Project.removeProject(
+          store,
+          enqueuePersist,
+          command.data,
+          Task.removeTask,
+          Item.removeItem,
+        );
       case "removeTask":
         return Task.removeTask(store, enqueuePersist, command.data, Item.removeItem);
       case "removeItem":

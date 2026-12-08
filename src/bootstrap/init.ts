@@ -13,8 +13,8 @@ async function init() {
 
   try {
     if (!rootEl) throw new Error("root not found");
-    const persistence = createPersistence();
-    const { projectActions, taskActions, itemActions, enqueuePersist, rehydrate } = persistence;
+    const { projectActions, taskActions, itemActions, enqueuePersist, rehydrate } =
+      createPersistence();
     const { store, bind } = createSnapshot(rehydrate);
     const selectors = buildStoreSelectors(store);
     const loadState = {
